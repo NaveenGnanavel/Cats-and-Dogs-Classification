@@ -1,0 +1,10 @@
+# Cats and Dogs Classification - Requirements
+
+tensorflow
+numpy
+pandas
+matplotlib
+scikit-learn
+Pillow
+jupyter
+ipykernel
