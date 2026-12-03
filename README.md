@@ -116,9 +116,9 @@ Cats-and-Dogs-Classification/
 │   ├── .gitkeep
 │   ├── accuracy_plot.png
 │   ├── classification_report.csv
-│   ├── confusion_plot.png
+│   ├── confusion_matrix.png
 │   ├── loss_plot.png
-│   └── sample_image.png
+│   └── sample_images.png
 │
 ├── Cat_and_Dog_Classification.ipynb
 ├── requirements.txt
